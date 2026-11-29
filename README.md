@@ -15,7 +15,7 @@ grow around real needs.
 ## Getting started
 
 ```bash
-git clone https://github.com/OWNER/trip.git
+git clone https://github.com/francis452/trip.git
 cd trip
 ```
 
