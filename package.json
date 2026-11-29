@@ -1,0 +1,45 @@
+{
+  "name": "trip",
+  "version": "0.1.0",
+  "private": true,
+  "description": "旅行攻略网站 —— 中国十大旅行景点详细攻略",
+  "scripts": {
+    "dev": "next dev",
+    "build": "npm run content:check && next build",
+    "prebuild": "npm run content:gen",
+    "start": "node scripts/serve.mjs",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "pretypecheck": "npm run content:gen",
+    "content:gen": "tsx scripts/check-content.ts --gen",
+    "content:check": "tsx scripts/check-content.ts --check",
+    "predev": "npm run content:gen",
+    "images:prepare": "python scripts/prepare-images.py",
+    "test": "npm run content:gen && tsx --test src/lib/filters.test.ts",
+    "test:export": "node scripts/smoke-check.mjs"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "gray-matter": "^4.0.3",
+    "lucide-react": "^0.469.0",
+    "next": "^15.5.29",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.17.0",
+    "eslint-config-next": "^15.5.29",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

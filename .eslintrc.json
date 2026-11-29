@@ -1,0 +1,4 @@
+{
+  "extends": ["next/core-web-vitals"],
+  "ignorePatterns": ["src/content/generated/**", ".next/**", "out/**", "node_modules/**"]
+}
