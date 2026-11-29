@@ -1,23 +1,40 @@
 # trip
 
-A minimal repository containing only this README file.
+一个旅行攻略内容站，收录中国十大旅行景点的详细攻略页面。
 
-## Description
+## 项目文档
 
-The **trip** project is a starting point for travel planning notes, itineraries, and
-resources. It intentionally starts with nothing but this README so the structure can
-grow around real needs.
+- **[旅行攻略网站需求文档.md](docs/旅行攻略网站需求文档.md)** —— 完整 PRD，含目标与用户、内容规范、功能需求与验收标准、数据模型、技术方案、里程碑与风险登记册。
 
-## Contents
+## 规划中的内容范围
 
-- `README.md` - project overview and usage notes.
+覆盖 10 个景点，每个景点页含 12 个内容模块（概览 / 亮点 / 最佳时间 / 交通 / 门票预约 / 游玩路线 / 打卡点 / 美食 / 住宿 / 实用贴士 / 实用信息 / 周边联动）。
 
-## Getting started
+| # | 景点 | 类型 | 建议游玩 |
+| --: | --- | --- | --- |
+| 1 | 八达岭长城 | 历史古迹 | 1 天 |
+| 2 | 故宫博物院 | 历史古迹 | 0.5–1 天 |
+| 3 | 秦始皇兵马俑博物馆 | 历史古迹 | 0.5–1 天 |
+| 4 | 泰山 | 名山胜境 | 1–2 天 |
+| 5 | 黄山风景区 | 自然风光 | 1–2 天 |
+| 6 | 桂林漓江（阳朔段） | 自然风光 | 2 天 |
+| 7 | 张家界国家森林公园 | 自然风光 | 2–3 天 |
+| 8 | 九寨沟景区 | 自然风光 | 1–2 天 |
+| 9 | 布达拉宫 | 历史古迹 | 0.5 天 |
+| 10 | 莫高窟 | 历史古迹 | 0.5–1 天 |
 
-```bash
-git clone https://github.com/francis452/trip.git
-cd trip
-```
+## 当前状态
+
+- ✅ 需求文档已完成（v1.0）
+- ⬜ M0 工程脚手架
+- ⬜ M1 数据模型与样板景点
+- ⬜ M2 全部景点内容与功能开发
+- ⬜ M3 打磨与性能优化
+- ⬜ M4 验收与发布
+
+## 技术栈（规划）
+
+Next.js 15（App Router）+ TypeScript + Tailwind CSS + MDX 内容源 + Zod 构建期校验。
 
 ## License
 

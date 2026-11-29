@@ -1,0 +1,9 @@
+# 仓库内统一以 LF 存储，Windows 检出时自动转换
+* text=auto
+
+# 文本文件统一 LF，避免中文文档产生换行符差异
+*.md   text eol=lf
+*.ts   text eol=lf
+*.tsx  text eol=lf
+*.json text eol=lf
+*.css  text eol=lf
